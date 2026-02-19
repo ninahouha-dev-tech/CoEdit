@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-accent: var(--accent);
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #0f172a;
+  --accent: #6366f1;
+}
+
+.dark {
+  --background: #0f172a;
+  --foreground: #f8fafc;
+  --accent: #818cf8;
+}
+
+body {
+  @apply bg-background text-foreground transition-colors duration-300;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+.editor-container {
+  @apply min-h-[500px] w-full p-4 border border-slate-200 dark:border-slate-700 rounded-lg focus-within:ring-2 focus-within:ring-accent transition-all bg-white dark:bg-slate-800 shadow-sm;
+}
